@@ -1,0 +1,91 @@
+*{
+    margin:0px;
+    padding: 0px;
+}
+
+img{
+    border-radius:20px;
+    width: 200px;
+}
+
+
+nav{
+    background-color: rgb(150, 206, 154);
+    padding: 10px;
+    text-align: center;
+    font-size: larger;
+    position: fixed;
+    width:100%
+}
+
+a{
+    text-decoration: none;
+    color: teal;
+}
+a:hover{
+    background-color: black;
+    color: aliceblue;
+    padding: 5px;
+    margin-left: 20px;
+}
+a:visited{
+    background-color: red;
+    color: beige;
+}
+
+body{
+    background-color: aquamarine;
+    margin-left: 20px;
+
+
+}
+
+#about{
+
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+section{
+    background-color: beige;
+    margin-left: 70px;
+    margin-right: 70px;
+    box-shadow: 5px 5px 5px black;
+    width: 60%;
+    border-radius: 15px 0px 15px 0px;
+    padding: 10px;
+
+}
+#skills,#hobbies,#experience{
+    width:30%;
+    padding: 20px;
+}
+
+#experience,#hobbies{
+    margin-left: auto;
+}
+
+
+.about-p{
+    margin-top: 200px;
+}
+
+footer{
+    background-color: brown;
+    margin-left: 90px;
+    box-shadow: 30px cornflowerblue;
+    width: 60%;
+    padding:10px;
+    border-radius: 15px 0px 6px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.contact img{
+    width: 20px;
+    height:20px;
+    border-radius: 80%;
+}
+
